@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    
+    <queries>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE" />
+        </intent>
+    </queries>
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PathPiolet"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config">
+        <activity
+            android:name=".ui.RoadmapActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.PathPiolet">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.PathPiolet" />
+        <activity android:name=".ui.ActivityHistoryActivity" android:exported="false" />
+        <activity android:name=".ui.ContactUsActivity" android:exported="false" />
+        <activity android:name=".ui.AboutUsActivity" android:exported="false" />
+        <activity android:name=".ui.SettingsActivity" android:exported="false" />
+        <activity android:name=".ui.FoundationActivity" android:exported="false" />
+        <activity android:name=".ui.PreparationActivity" android:exported="false" />
+        <activity android:name=".ui.GraduationActivity" android:exported="false" />
+        <activity android:name=".ui.MastersActivity" android:exported="false" />
+        <activity android:name=".ui.PhdActivity" android:exported="false" />
+        <activity android:name=".ui.CollegeListingActivity" android:exported="false" />
+        <activity android:name=".ui.CollegesActivity" android:exported="false" />
+        <activity android:name=".ui.CollegeDetailsActivity" android:exported="false" />
+        <activity android:name=".ui.SubjectDetailActivity" android:exported="false" />
+        <activity android:name=".ui.CareerSuccessActivity" android:exported="false" />
+        <activity android:name=".ui.PreferencesActivity" android:exported="false" />
+        <activity android:name=".ui.AiProcessingActivity" android:exported="false" />
+        <activity android:name=".ui.AiResultsActivity" android:exported="false" />
+        <activity android:name=".ui.ChangePasswordActivity" android:exported="false" />
+        <activity android:name=".ui.QnaActivity" android:exported="false" />
+        <activity android:name=".ui.LegalActivity" android:exported="false" />
+        <activity android:name=".ui.EditCareerActivity" android:exported="false" />
+        <activity android:name=".SubscriptionActivity" android:exported="false" />
+
+        <!-- Subject Screens -->
+        <activity android:name=".ui.MathematicsActivity" android:exported="false" />
+        <activity android:name=".ui.PhysicsActivity" android:exported="false" />
+        <activity android:name=".ui.ChemistryActivity" android:exported="false" />
+
+        <!-- Career Roles -->
+        <activity android:name=".ui.SoftwareDeveloperActivity" android:exported="false" />
+        <activity android:name=".ui.WebDeveloperActivity" android:exported="false" />
+        <activity android:name=".ui.DataScientistActivity" android:exported="false" />
+        <activity android:name=".ui.AppDeveloperActivity" android:exported="false" />
+        <activity android:name=".ui.DevOpsEngineerActivity" android:exported="false" />
+        <activity android:name=".ui.CloudEngineerActivity" android:exported="false" />
+        <activity android:name=".ui.SoftwareDeveloperBscActivity" android:exported="false" />
+        <activity android:name=".ui.WebDeveloperBscActivity" android:exported="false" />
+        <activity android:name=".ui.DataAnalystActivity" android:exported="false" />
+        <activity android:name=".ui.SystemAnalystActivity" android:exported="false" />
+        <activity android:name=".ui.ITSupportActivity" android:exported="false" />
+        <activity android:name=".ui.ResearchAssistantActivity" android:exported="false" />
+
+        <!-- File Provider for Camera -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

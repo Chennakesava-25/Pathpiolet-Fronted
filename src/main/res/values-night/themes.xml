@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.PathPiolet" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#28666E</item>
+        <item name="colorPrimaryVariant">#2E5BB6</item>
+        <item name="colorOnPrimary">#28666E</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:textColorPrimary">@color/app_text_primary</item>
+    </style>
+</resources>

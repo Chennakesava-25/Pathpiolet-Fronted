@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="splash_primary">#000000</color>
+    
+    <!-- Roadmap Colors -->
+    <color name="roadmap_primary">#1E3A8A</color>
+    <color name="roadmap_secondary">#4F46E5</color>
+    <color name="roadmap_background">#F8FAFC</color>
+    <color name="roadmap_timeline_blue">#1E3A8A</color>
+    <color name="roadmap_step_1">#1E3A8A</color>
+    <color name="roadmap_step_2">#4F46E5</color>
+    <color name="roadmap_step_3">#8A70FF</color>
+    <color name="roadmap_step_4">#1E3A8A</color>
+    <color name="roadmap_success">#27AE60</color>
+    <color name="roadmap_gray">#7C86A2</color>
+    <color name="roadmap_light_gray">#E5E7EB</color>
+    <color name="roadmap_text_light">#7C86A2</color>
+
+    <!-- Graduation Module specific colors -->
+    <color name="btech_gradient_start">#1E3A8A</color>
+    <color name="btech_gradient_end">#4F46E5</color>
+    <color name="bsc_gradient_start">#8A70FF</color>
+    <color name="bsc_gradient_end">#1E3A8A</color>
+    <color name="chip_ai_ml">#1E3A8A</color>
+    <color name="chip_data_science">#8A70FF</color>
+    <color name="chip_security">#1E3A8A</color>
+    <color name="chip_cloud">#4F46E5</color>
+    <color name="chip_advanced_computing">#1E3A8A</color>
+    <color name="outcome_bg_blue">#E8F0FF</color>
+    <color name="outcome_bg_yellow">#E8F0FF</color>
+    <color name="focus_bg_blue">#F0F4FF</color>
+    <color name="focus_bg_yellow">#F0F4FF</color>
+
+    <!-- M.Tech / M.Sc Colors -->
+    <color name="mtech_gradient_start">#8A70FF</color>
+    <color name="mtech_gradient_end">#7C4DFF</color>
+    <color name="msc_gradient_start">#8A70FF</color>
+    <color name="msc_gradient_end">#28666E</color>
+    <color name="chip_gate">#8A70FF</color>
+    <color name="chip_university">#28666E</color>
+    <color name="focus_bg_purple">#F3E5F5</color>
+    <color name="focus_bg_yellow_light">#F3E5F5</color>
+
+    <!-- Ph.D Colors -->
+    <color name="phd_primary">#1E3A8A</color>
+    <color name="phd_gradient_start">#1E3A8A</color>
+    <color name="phd_gradient_end">#4F46E5</color>
+    <color name="phd_card_bg">#E8F0FF</color>
+    <color name="phd_journey_bg">#F0F4FF</color>
+    
+    <!-- Research Area Colors -->
+    <color name="research_ai_bg">#E3F2FD</color>
+    <color name="research_quantum_bg">#F3E5F5</color>
+    <color name="research_security_bg">#F0F4FF</color>
+    <color name="research_data_bg">#E8F5E9</color>
+    <color name="research_systems_bg">#E0F7FA</color>
+    
+    <color name="career_path_bg">#28666E</color>
+
+    <!-- Timeline Refinement Colors -->
+    <color name="timeline_icon_blue">#28666E</color>
+    <color name="timeline_icon_purple">#8A70FF</color>
+    <color name="timeline_icon_yellow">#28666E</color>
+    <color name="timeline_icon_green">#00BFA5</color>
+    <color name="timeline_arrow_bg">#F0F4FF</color>
+    <color name="timeline_text_title">#28666E</color>
+    <color name="timeline_text_subtitle">#28666E</color>
+    <color name="timeline_line_blue">#28666E</color>
+    <color name="timeline_area_bg">#F4F7FF</color>
+    
+    <!-- Career Success Colors -->
+    <color name="job_icon_bg_blue">#E3F2FD</color>
+    <color name="job_icon_bg_purple">#F3E5F5</color>
+    <color name="job_icon_bg_yellow">#FFF8E1</color>
+    <color name="job_icon_bg_green">#E8F5E9</color>
+    <color name="job_icon_bg_orange">#FFF3E0</color>
+    <color name="job_icon_bg_cyan">#E0F7FA</color>
+    <color name="job_icon_bg_violet">#F3E5F5</color>
+    <color name="career_success_green">#00C853</color>
+    <color name="career_light_blue_bg">#E3F2FD</color>
+    <color name="career_light_yellow_bg">#FFF8E1</color>
+
+    <!-- Theme Aware Colors -->
+    <color name="app_text_primary">#000000</color>
+    <color name="app_input_text_color">#000000</color>
+    <color name="app_background">#FFFFFF</color>
+    <color name="app_input_bg">#F8F9FB</color>
+    <color name="app_divider">#EEEEEE</color>
+    <color name="status_bar_gray">#F2F2F2</color>
+</resources>

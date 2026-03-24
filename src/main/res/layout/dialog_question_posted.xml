@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="300.dp"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="24.dp"
+    app:cardElevation="8.dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24.dp">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="64.dp"
+            android:layout_height="64.dp"
+            app:cardBackgroundColor="#E6F7EF"
+            app:cardCornerRadius="32.dp"
+            app:cardElevation="0.dp">
+            <ImageView
+                android:layout_width="32.dp"
+                android:layout_height="32.dp"
+                android:layout_gravity="center"
+                android:src="@android:drawable/button_onoff_indicator_on"
+                app:tint="#4DB6AC" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24.dp"
+            android:text="Question Posted!"
+            android:textColor="#28666E"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12.dp"
+            android:gravity="center"
+            android:text="Your question has been\nsuccessfully submitted."
+            android:textColor="#7C86A2"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnGoToQna"
+            android:layout_width="match_parent"
+            android:layout_height="56.dp"
+            android:layout_marginTop="24.dp"
+            android:backgroundTint="#28666E"
+            android:text="Go to My QnA"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            app:cornerRadius="16.dp" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

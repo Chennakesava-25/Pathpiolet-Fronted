@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">10.63.12.67</domain>
+        <domain includeSubdomains="true">10.224.155.67</domain>
+        <domain includeSubdomains="true">172.23.52.173</domain>
+        <domain includeSubdomains="true">10.137.173.67</domain>
+        <domain includeSubdomains="true">10.0.2.2</domain>
+        <domain includeSubdomains="true">127.0.0.1</domain>
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">10.109.153.67</domain>
+        <domain includeSubdomains="true">10.240.188.67</domain>
+        <domain includeSubdomains="true">180.235.121.253</domain>
+    </domain-config>
+</network-security-config>

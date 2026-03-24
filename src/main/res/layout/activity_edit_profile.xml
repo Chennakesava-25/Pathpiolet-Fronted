@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="?attr/actionBarSize"
+        android:paddingTop="32dp"
+        android:background="@color/white"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Edit Profile"
+            android:textColor="#28666E"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnSaveTop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginEnd="16.dp"
+            android:padding="8.dp"
+            android:text="Save"
+            android:textColor="#28666E"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <include
+        android:id="@+id/btnBack"
+        layout="@layout/layout_back_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:layout_marginStart="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/app_divider"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/divider">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20.dp"
+            android:paddingTop="24.dp"
+            android:paddingBottom="24.dp">
+
+            <!-- Avatar -->
+            <FrameLayout
+                android:layout_width="110.dp"
+                android:layout_height="110.dp"
+                android:layout_gravity="center">
+                
+                <androidx.cardview.widget.CardView
+                    android:layout_width="100.dp"
+                    android:layout_height="100.dp"
+                    android:layout_gravity="center"
+                    app:cardCornerRadius="50.dp"
+                    app:cardElevation="4.dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#8E99D6">
+
+                        <TextView
+                            android:id="@+id/tvInitial"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:text="V"
+                            android:textColor="#FFFFFF"
+                            android:textSize="40sp" />
+
+                        <ImageView
+                            android:id="@+id/imgProfile"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:visibility="gone"/>
+                    </FrameLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Camera Button with White Border -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="38.dp"
+                    android:layout_height="38.dp"
+                    android:layout_gravity="bottom|end"
+                    android:layout_margin="2.dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="19.dp"
+                    app:cardElevation="5.dp">
+                    
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/btnChangePhoto"
+                        android:layout_width="32.dp"
+                        android:layout_height="32.dp"
+                        android:layout_gravity="center"
+                        app:cardBackgroundColor="#28666E"
+                        app:cardCornerRadius="16.dp"
+                        app:cardElevation="0.dp">
+                        
+                        <ImageView
+                            android:layout_width="16.dp"
+                            android:layout_height="16.dp"
+                            android:layout_gravity="center"
+                            android:src="@android:drawable/ic_menu_camera"
+                            app:tint="#FFFFFF" />
+                    </androidx.cardview.widget.CardView>
+                </androidx.cardview.widget.CardView>
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="12.dp"
+                android:text="Tap to change profile picture"
+                android:textColor="#7C86A2"
+                android:textSize="12sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="24.dp" />
+
+            <!-- Form Fields -->
+            <include layout="@layout/item_edit_field" android:id="@+id/fieldFullName" />
+            <include layout="@layout/item_edit_field" android:id="@+id/fieldPhone" />
+            <include layout="@layout/item_edit_field" android:id="@+id/fieldAge" />
+            <include layout="@layout/item_edit_field" android:id="@+id/fieldEmail" />
+            <include layout="@layout/item_edit_field" android:id="@+id/fieldEducation" />
+            <include layout="@layout/item_edit_field" android:id="@+id/fieldInterested" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="32.dp" />
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="56.dp"
+                android:backgroundTint="#28666E"
+                android:text="Save Changes"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:cornerRadius="16.dp" />
+
+            <TextView
+                android:id="@+id/btnCancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="16.dp"
+                android:padding="12.dp"
+                android:text="Cancel"
+                android:textColor="#7C86A2"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

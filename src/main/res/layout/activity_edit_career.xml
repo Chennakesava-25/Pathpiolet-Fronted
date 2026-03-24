@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F9FF">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/roadmap_primary"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+            <TextView
+                android:id="@+id/tvToolbarTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Edit Career Details"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Title -->
+            <TextView style="@style/SectionHeaderStyle" android:text="Title" />
+            <EditText
+                android:id="@+id/etTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Career Title"
+                android:inputType="text"
+                android:background="@android:color/white"
+                android:padding="12dp" />
+
+            <!-- Overview -->
+            <TextView style="@style/SectionHeaderStyle" android:text="Overview" />
+            <EditText
+                android:id="@+id/etOverview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Overview"
+                android:inputType="textMultiLine"
+                android:gravity="top"
+                android:minLines="3"
+                android:background="@android:color/white"
+                android:padding="12dp" />
+
+            <!-- Technical Skills -->
+            <TextView style="@style/SectionHeaderStyle" android:text="Technical Skills" />
+            <EditText
+                android:id="@+id/etTechnicalSkills"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Technical Skills"
+                android:inputType="textMultiLine"
+                android:gravity="top"
+                android:minLines="3"
+                android:background="@android:color/white"
+                android:padding="12dp" />
+
+            <!-- Soft Skills -->
+            <TextView style="@style/SectionHeaderStyle" android:text="Soft Skills" />
+            <EditText
+                android:id="@+id/etSoftSkills"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Soft Skills"
+                android:inputType="textMultiLine"
+                android:gravity="top"
+                android:minLines="2"
+                android:background="@android:color/white"
+                android:padding="12dp" />
+
+            <!-- Roadmap -->
+            <TextView style="@style/SectionHeaderStyle" android:text="Roadmap" />
+            <EditText
+                android:id="@+id/etRoadmap"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Roadmap"
+                android:inputType="textMultiLine"
+                android:gravity="top"
+                android:minLines="3"
+                android:background="@android:color/white"
+                android:padding="12dp" />
+
+            <!-- Projects -->
+            <TextView style="@style/SectionHeaderStyle" android:text="Projects" />
+            <EditText
+                android:id="@+id/etProjects"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Projects"
+                android:inputType="textMultiLine"
+                android:gravity="top"
+                android:minLines="3"
+                android:background="@android:color/white"
+                android:padding="12dp" />
+
+            <!-- Salary -->
+            <TextView style="@style/SectionHeaderStyle" android:text="Salary" />
+            <EditText
+                android:id="@+id/etSalary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Salary Expectations"
+                android:inputType="textMultiLine"
+                android:gravity="top"
+                android:minLines="2"
+                android:background="@android:color/white"
+                android:padding="12dp" />
+
+            <!-- Growth -->
+            <TextView style="@style/SectionHeaderStyle" android:text="Growth" />
+            <EditText
+                android:id="@+id/etGrowth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Career Growth"
+                android:inputType="textMultiLine"
+                android:gravity="top"
+                android:minLines="2"
+                android:background="@android:color/white"
+                android:padding="12dp" />
+
+            <!-- Recruiters -->
+            <TextView style="@style/SectionHeaderStyle" android:text="Recruiters" />
+            <EditText
+                android:id="@+id/etRecruiters"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Top Recruiters"
+                android:inputType="textMultiLine"
+                android:gravity="top"
+                android:minLines="2"
+                android:background="@android:color/white"
+                android:padding="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:text="Save Changes"
+                android:padding="16dp"
+                app:cornerRadius="12dp"
+                android:backgroundTint="@color/roadmap_primary" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
